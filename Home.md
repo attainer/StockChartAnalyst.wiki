@@ -1,4 +1,7 @@
-이 페이지에서는 차트통계분석기의 설치법과 사용법에 대해 설명합니다.
+# 차트통계분석기
+차트통계분석기는 주식 트레이더들을 위한 분석 도구입니다.
+
+[홈페이지](https://github.com/attainer/StockChartAnalyst)
 
 [설치법](https://github.com/attainer/StockChartAnalyst/wiki/%EC%84%A4%EC%B9%98%EB%B0%A9%EB%B2%95)
 
